@@ -48,13 +48,13 @@ A thermistor-based voltage divider converts temperature-dependent resistance cha
 
 A variable voltage source was used during simulation to represent the thermistor's changing output voltage.
 
-![Multisim circuit schematic](images/multisim-schematic.png)
+*The Multisim schematic is included in the [project report](coffee-cooler-report.pdf).*
 
 ## PWM Investigation
 
 A PWM control stage was investigated using a comparator and a 1 kHz triangular waveform to achieve gradual motor speed control.
 
-![PWM simulation](images/pwm-simulation.png)
+*The simulated PWM waveform is included in the [project report](coffee-cooler-report.pdf).*
 
 Although PWM generation was demonstrated in simulation, the physical motor did not exhibit the intended gradual speed variation. Consequently, temperature-dependent ON/OFF switching remained the primary demonstrated functionality.
 
@@ -68,9 +68,9 @@ The circuit was assembled and tested incrementally:
 4. Integrated the individual subsystems.
 5. Investigated and resolved switching instability.
 
-![Hardware prototype](images/prototype-side-view.jpg)
+![Hardware prototype](Untitled_Message/IMG_0410.jpeg)
 
-![Breadboard assembly](images/prototype-top-view.jpg)
+![Two-breadboard assembly](Untitled_Message/IMG_0411.jpeg)
 
 ## Engineering Challenges and Troubleshooting
 
@@ -130,7 +130,7 @@ Testing demonstrated temperature-dependent switching functionality. Precise temp
 
 The original laboratory report contains theoretical calculations, simulation results, experimental procedures, and engineering observations.
 
-[Project Report](documentation/coffee-cooler-report.pdf)
+[Project Report](coffee-cooler-report.pdf)
 
 ## References
 
